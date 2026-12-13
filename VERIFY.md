@@ -2,22 +2,28 @@
 
 Сверьте файл до запуска и распаковки. Для каждого выпуска опубликован свой список SHA-256. Проверка помогает обнаружить повреждение или подмену файла относительно списка на GitHub. Цифровую подпись издателя она не заменяет.
 
-1. Откройте [нужный выпуск](https://github.com/JiMakc/Atlas-Releases/releases) и скачайте пакет и `SHA256SUMS.txt` из него. Для [Atlas 0.0.56](https://github.com/JiMakc/Atlas-Releases/releases/tag/v0.0.56) используйте [этот список](https://github.com/JiMakc/Atlas-Releases/releases/download/v0.0.56/SHA256SUMS.txt).
-2. Откройте терминал или PowerShell в папке загрузки. Выполните команду для своей платформы. В примерах указаны имена файлов 0.0.56.
+1. Откройте [нужный выпуск](https://github.com/JiMakc/Atlas-Releases/releases) и скачайте пакет и `SHA256SUMS.txt` из него. Для [Atlas 0.0.57](https://github.com/JiMakc/Atlas-Releases/releases/tag/v0.0.57) используйте [этот список](https://github.com/JiMakc/Atlas-Releases/releases/download/v0.0.57/SHA256SUMS.txt).
+2. Откройте терминал или PowerShell в папке загрузки. Выполните команду для своей платформы. В примерах указаны имена файлов 0.0.57.
 3. Найдите в списке строку с **тем же полным именем файла**. Сравните все 64 символа слева с результатом команды. Регистр букв значения не имеет.
 
-Список выпуска 0.0.56 охватывает семь файлов. SHA-256 самого [списка](https://github.com/JiMakc/Atlas-Releases/releases/download/v0.0.56/SHA256SUMS.txt) должен совпадать со значением `9ab6d6aa811c5e4dc230ffe7a26830e4a03d80b678bfea6772047f16d9c3277d`.
+Список выпуска 0.0.57 охватывает семь файлов. SHA-256 самого [списка](https://github.com/JiMakc/Atlas-Releases/releases/download/v0.0.57/SHA256SUMS.txt) должен совпадать со значением `b0bf70c4832e418941e57ae52a1083e4ca7efe06cc183aaec689d83ef4cdb4ac`.
+
+### Проверка при установке из браузера
+
+На подключённом сервере Linux Atlas проверяет подпись Ed25519 для выбранного пакета. Подпись связывает версию, архитектуру, имя, размер, SHA-256 и ревизию сборки с официальным репозиторием. Для первого подключения администратор сервера сверяет открытый ключ издателя по отдельному доверенному каналу.
+
+Проверка подписи относится к записям Linux в каталоге обновлений. Установщик Windows не имеет подписи Authenticode.
 
 ### macOS · Терминал
 
 ```sh
-shasum -a 256 "Atlas-v0.0.56-macOS-arm64.tar.gz"
+shasum -a 256 "Atlas-v0.0.57-macOS-arm64.tar.gz"
 ```
 
 ### Windows · PowerShell
 
 ```powershell
-(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Atlas-Setup-0.0.56-win-x64.exe").Hash
+(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Atlas-Setup-0.0.57-win-x64.exe").Hash
 ```
 
 ### Linux · Терминал
@@ -25,13 +31,13 @@ shasum -a 256 "Atlas-v0.0.56-macOS-arm64.tar.gz"
 Для x64 выполните
 
 ```sh
-sha256sum Atlas-v0.0.56-linux-x64.tar.gz
+sha256sum Atlas-v0.0.57-linux-x64.tar.gz
 ```
 
 Для ARM64 выполните
 
 ```sh
-sha256sum Atlas-v0.0.56-linux-arm64.tar.gz
+sha256sum Atlas-v0.0.57-linux-arm64.tar.gz
 ```
 
 При ручной загрузке установщика отдельно проверьте и его.
@@ -40,7 +46,7 @@ sha256sum Atlas-v0.0.56-linux-arm64.tar.gz
 sha256sum install-atlas-vps.py
 ```
 
-[Команды для VPS](INSTALL-0.0.56.md) проверяют загрузчик и выбранный архив автоматически.
+[Команды для VPS](INSTALL-0.0.57.md) проверяют загрузчик и выбранный архив автоматически.
 
 > [!WARNING]
 > Если имя отсутствует в списке или сумма отличается, остановитесь. Повторно скачайте оба файла из одного официального выпуска. При повторном расхождении сохраните имя файла и обе контрольные суммы для разбора. Не запускайте этот файл и не отключайте защиту системы.
