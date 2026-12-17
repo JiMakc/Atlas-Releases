@@ -2,11 +2,11 @@
 
 Сверьте файл до запуска и распаковки. Для каждого выпуска опубликован свой список SHA-256. Проверка помогает обнаружить повреждение или подмену файла относительно списка на GitHub. Цифровую подпись издателя она не заменяет.
 
-1. Откройте [нужный выпуск](https://github.com/JiMakc/Atlas-Releases/releases) и скачайте пакет и `SHA256SUMS.txt` из него. Для [Atlas 0.0.63](https://github.com/JiMakc/Atlas-Releases/releases/tag/v0.0.63) используйте [этот список](https://github.com/JiMakc/Atlas-Releases/releases/download/v0.0.63/SHA256SUMS.txt).
-2. Откройте терминал или PowerShell в папке загрузки. Выполните команду для своей платформы. В примерах указаны имена файлов 0.0.63.
+1. Откройте [нужный выпуск](https://github.com/JiMakc/Atlas-Releases/releases) и скачайте пакет и `SHA256SUMS.txt` из него. Для [Atlas 0.0.64](https://github.com/JiMakc/Atlas-Releases/releases/tag/v0.0.64) используйте [этот список](https://github.com/JiMakc/Atlas-Releases/releases/download/v0.0.64/SHA256SUMS.txt).
+2. Откройте терминал или PowerShell в папке загрузки. Выполните команду для своей платформы. В примерах указаны имена файлов 0.0.64.
 3. Найдите в списке строку с **тем же полным именем файла**. Сравните все 64 символа слева с результатом команды. Регистр букв значения не имеет.
 
-Список выпуска 0.0.63 охватывает семь файлов. SHA-256 самого [списка](https://github.com/JiMakc/Atlas-Releases/releases/download/v0.0.63/SHA256SUMS.txt) должен совпадать со значением `f876a89e14a40fa25a899cf22ac355a12fb38fad2e80aa717f8545be584847d3`.
+Список выпуска 0.0.64 охватывает семь файлов. SHA-256 самого [списка](https://github.com/JiMakc/Atlas-Releases/releases/download/v0.0.64/SHA256SUMS.txt) должен совпадать со значением `6c0e6db01c52813c60457053a78e00d2347dd961b10333d14a1548108e9c70fe`.
 
 ### Проверка при установке из браузера
 
@@ -17,13 +17,13 @@
 ### macOS · Терминал
 
 ```sh
-shasum -a 256 "Atlas-v0.0.63-macOS-arm64.tar.gz"
+shasum -a 256 "Atlas-v0.0.64-macOS-arm64.tar.gz"
 ```
 
 ### Windows · PowerShell
 
 ```powershell
-(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Atlas-Setup-0.0.63-win-x64.exe").Hash
+(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Atlas-Setup-0.0.64-win-x64.exe").Hash
 ```
 
 ### Linux · Терминал
@@ -31,13 +31,13 @@ shasum -a 256 "Atlas-v0.0.63-macOS-arm64.tar.gz"
 Для x64 выполните
 
 ```sh
-sha256sum Atlas-v0.0.63-linux-x64.tar.gz
+sha256sum Atlas-v0.0.64-linux-x64.tar.gz
 ```
 
 Для ARM64 выполните
 
 ```sh
-sha256sum Atlas-v0.0.63-linux-arm64.tar.gz
+sha256sum Atlas-v0.0.64-linux-arm64.tar.gz
 ```
 
 При ручной загрузке установщика отдельно проверьте и его.
@@ -46,7 +46,7 @@ sha256sum Atlas-v0.0.63-linux-arm64.tar.gz
 sha256sum install-atlas-vps.py
 ```
 
-[Команды для VPS](INSTALL-0.0.63.md) проверяют загрузчик и выбранный архив автоматически.
+[Команды для VPS](INSTALL-0.0.64.md) проверяют загрузчик и выбранный архив автоматически.
 
 > [!WARNING]
 > Если имя отсутствует в списке или сумма отличается, остановитесь. Повторно скачайте оба файла из одного официального выпуска. При повторном расхождении сохраните имя файла и обе контрольные суммы для разбора. Не запускайте этот файл и не отключайте защиту системы.
